@@ -154,6 +154,7 @@ hot-science-video/
 | [docs/04-素材规范.md](docs/04-素材规范.md) | 九宫格 / 分割 / 超分 / 抠图 |
 | [docs/05-渲染与质检.md](docs/05-渲染与质检.md) | 渲染命令 / 缓存坑 / 四遍质检 |
 | [docs/06-常见问题.md](docs/06-常见问题.md) | FAQ 与已知坑 |
+| [docs/07-发布指南.md](docs/07-发布指南.md) | Push 到 GitHub / Release / CI |
 
 ## ⚠️ IP 与版权声明
 
