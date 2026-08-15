@@ -42,6 +42,30 @@
 | 渲染 | Remotion 4.x | 1920×1080/30fps/H.264/yuv420p，字幕/动画/场景一体 |
 | 质检 | ffprobe + OpenCV + 自研脚本 | 规格、黑帧、抽帧 |
 
+## 🖼️ 效果展示
+
+> 以下为流水线真实产出（示例视频《无主灯是什么》）。角色形象为 AI 生成演示效果，版权归原版权方，商用需授权。
+
+**① 九宫格批量生图 → 自适应分割**（一次 1k 生成 9 张，realcugan 超分 2x 后入素材库）
+
+![九宫格批量生图](assets/screenshots/01_role_grid_9cells.jpg)
+
+**② 手账风背景（豆包/APIMart 生成）**
+
+![手账风背景](assets/screenshots/02_bg_livingroom.jpg)
+
+**③ 道具贴纸（垫真实产品图生成，外形更准）** —— 左：磁吸轨道灯；右：迷你筒灯（透明抠图）
+
+| 磁吸轨道灯 | 迷你筒灯（rembg 抠图） |
+|---|---|
+| ![磁吸轨道灯贴纸](assets/screenshots/03_track_light_sticker.jpg) | ![迷你筒灯透明贴纸](assets/screenshots/04_mini_downlight_alpha.png) |
+
+**④ 成片关键帧（Remotion 渲染，1920×1080/30fps）**
+
+| 开场（大吊灯问题） | 沙发区（磁吸轨道灯） | 片尾（黑板问答） |
+|---|---|---|
+| ![开场](assets/screenshots/05_frame_opening.jpg) | ![沙发区](assets/screenshots/06_frame_sofa_track.jpg) | ![片尾问答](assets/screenshots/07_frame_outro_qa.jpg) |
+
 ## 🚀 快速开始
 
 ### 环境要求
