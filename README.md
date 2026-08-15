@@ -25,7 +25,7 @@
 - **声音决定时间**：字幕与场景切换时间从旁白词语时间派生（豆包 TTS 句级对齐 / faster-whisper 词级补全）
 - **省钱批量生图**：3×3 九宫格一次生成 9 张 → 低能量线自适应分割 → ncnn-vulkan 超分 2x（1k→2k）
 - **四遍质检**：规格/黑帧检测 + 视觉模型目检 + 字幕时间轴校验 + 完整播放验证
-- **6 个校验器**：timeline / subtitles / materials / outro / QA / 素材引用，全部程序化
+- **4 个校验器**：timeline / subtitles / materials / outro，全部程序化
 
 ## 🧰 工具栈
 
@@ -135,8 +135,8 @@ hot-science-video/
 ├── skills/
 │   └── hot-science-video-skill/
 │       ├── SKILL.md        # 13 步流程技能定义（Hermes 技能）
-│       ├── scripts/        # Python 工具链（13 个脚本）
-│       ├── tests/          # 校验器（6 个）
+│       ├── scripts/        # Python 工具链（12 个脚本）
+│       ├── tests/          # 校验器（4 个）
 │       └── remotion/       # Remotion 渲染工程（src/ public/）
 ├── tools/                  # 超分/抠图二进制（git 忽略，按需下载）
 ├── py                      # Python 启动器（清 PYTHONPATH 污染）

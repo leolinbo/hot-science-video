@@ -7,7 +7,7 @@
 ### 新增（第一版完整流水线）
 
 - **13 步流程工程化**：选题拆解 → 项目初始化 → 文案 → 分镜 → 素材 → 配音 → 对齐 → 时间轴 → 渲染 → 质检 → 发布
-- **Python 工具链**（`skills/hot-science-video-skill/scripts/`）：
+- **Python 工具链**（`skills/hot-science-video-skill/scripts/`，12 个脚本）：
   - `doubao_tts.py`：豆包 TTS 配音（分句合成 + 句级对齐报告 + 缓存）
   - `build_timeline.py`：单一信息源 → 时间轴（场景无缝衔接，无黑屏间隙）
   - `gen_image.py` / `split_grid.py` / `upscale.py`：九宫格批量生图 → 自适应分割 → ncnn 超分
