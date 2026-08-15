@@ -1,0 +1,26 @@
+{
+  "project_id": "C000",
+  "question": "本条视频回答的一个问题",
+  "causal_chain": [
+    "因果链第 1 步",
+    "因果链第 2 步",
+    "因果链第 3 步"
+  ],
+  "narration": "完整口播全文（源文件。改口播只改这里，其余文件全部重新派生）",
+  "sentence_units": [
+    {"id": "n1", "text": "第一句口播"},
+    {"id": "n2", "text": "第二句口播"}
+  ],
+  "scene_plan": [
+    {
+      "scene_id": "s01",
+      "narration_ids": ["n1", "n2"],
+      "画面任务": "这一小段观众应该看见什么关系"
+    }
+  ],
+  "facts_to_verify": [],
+  "outro": {
+    "question": "片尾问题",
+    "answer": "片尾答案"
+  }
+}

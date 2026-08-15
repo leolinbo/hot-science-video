@@ -1,0 +1,24 @@
+{
+  "name": "hot-science-video-remotion",
+  "version": "0.1.0",
+  "private": true,
+  "description": "海绵宝宝经济学风格 AI 科普视频渲染器（推文 hot-science-video 流水线）",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render Video out/video.mp4",
+    "render:props": "remotion render Video out/video.mp4 --props"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "typescript": "^5.5.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "说明": "场景配置：只描述场景里有什么（无时间）。时间全部由 build_timeline.py 从 voice-alignment.json 派生，这里不要写任何秒数/帧数。元素坐标用推文三种布局（单主体/左右关系/过程关系），x/y 为左上角。",
+  "scenes": [
+    {
+      "id": "s01",
+      "narration_ids": ["n1", "n2"],
+      "background": {
+        "src": "01_素材库/spongebob/backgrounds/bikini_bottom.png",
+        "fit": "cover"
+      },
+      "elements": [
+        {
+          "id": "crab",
+          "src": "01_素材库/spongebob/characters/crab_proud.png",
+          "type": "character",
+          "layer": 2,
+          "x": 260,
+          "y": 420,
+          "width": 540,
+          "enter": "left",
+          "exit": "fade",
+          "float": true
+        }
+      ]
+    }
+  ]
+}

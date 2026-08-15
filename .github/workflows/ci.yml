@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  test:
+    name: Python 校验与冒烟测试
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 语法检查（全部 Python 脚本与校验器）
+        run: |
+          python -m py_compile skills/hot-science-video-skill/scripts/*.py
+          python -m py_compile skills/hot-science-video-skill/tests/*.py
+          python -m py_compile scripts/validate_json.py scripts/smoke_timeline.py
+
+      - name: JSON 可解析校验（仓库内全部 JSON）
+        run: python scripts/validate_json.py
+
+      - name: 时间轴派生冒烟测试（build_timeline 端到端）
+        run: python scripts/smoke_timeline.py
+
+      - name: 模板完整性检查
+        run: |
+          test -f 02_项目/C000_项目模板/project.json
+          test -f 02_项目/C000_项目模板/DESIGN.md
+          test -f 02_项目/C000_项目模板/script/故事脚本.md
+          test -f .env.example && echo "env.example OK"
+          test -f requirements.txt && echo "requirements OK"

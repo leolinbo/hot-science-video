@@ -1,0 +1,50 @@
+# ===== 密钥（永不入库） =====
+.env
+*.env
+.env.local
+
+# ===== Python =====
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# ===== Node =====
+node_modules/
+
+# ===== Remotion 渲染产物与缓存 =====
+skills/hot-science-video-skill/remotion/out/
+skills/hot-science-video-skill/remotion/.remotion/
+skills/hot-science-video-skill/remotion/build/
+skills/hot-science-video-skill/remotion/preview_frames*/
+skills/hot-science-video-skill/remotion/public/assets/
+
+# ===== 素材工作区（未登记/中间产物不入库） =====
+01_素材库/generated/
+01_素材库/rejected/
+01_素材库/spongebob/
+
+# ===== 项目产物（视频/音频/审稿图） =====
+02_项目/*/audio/*.wav
+02_项目/*/audio/*.mp3
+02_项目/*/qa/
+02_项目/*/deliverables/*.mp4
+02_项目/*/deliverables/*.srt
+02_项目/C001*/
+02_项目/*/data/timeline*.json
+
+# ===== 二进制工具（超分/抠图引擎，按需下载） =====
+tools/
+
+# ===== 临时 =====
+.tmp-*
+*.log
+.DS_Store
+Thumbs.db
+
+# ===== 字体（中易 SimHei 有商用版权，不随仓库分发；渲染前自备到
+#       remotion/public/ 与 assets/font/，或用开源字体替换后改 SubtitleLayer） =====
+*.ttf
+*.otf
+!skills/hot-science-video-skill/remotion/public/README.md

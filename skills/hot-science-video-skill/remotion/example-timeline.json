@@ -1,0 +1,18 @@
+{
+  "timeline": {
+    "fps": 30,
+    "width": 1920,
+    "height": 1080,
+    "duration_in_frames": 180,
+    "root_dir": "D:\\projects\\hot-science-video",
+    "说明": "渲染管线自检用示例：无背景图（Scene 回退纯色 #0b1026）、无元素。验证 TS 编译/字体加载/字幕层/规格输出。",
+    "scenes": [
+      {"id": "s01", "from_frame": 0, "to_frame": 90, "elements": []},
+      {"id": "s02", "from_frame": 90, "to_frame": 180, "elements": []}
+    ],
+    "subtitles": [
+      {"id": "n1", "scene_id": "s01", "text": "渲染管线测试：第一句", "from_frame": 10, "to_frame": 80},
+      {"id": "n2", "scene_id": "s02", "text": "渲染管线测试：第二句", "from_frame": 100, "to_frame": 170}
+    ]
+  }
+}

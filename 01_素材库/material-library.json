@@ -1,0 +1,342 @@
+{
+  "version": 1,
+  "说明": "共享素材库登记表。每张新图先进入 generated/，检查通过后在此登记为「可使用」并移动到正式目录；水印、绿边、错误角色进 rejected/ 并登记为「已淘汰」（后续项目检索不到）。字段：type=角色/背景/道具, name=人读名, file=相对项目根路径, description=实际画了什么, status=待确认/待处理/可使用/已淘汰",
+  "materials": [
+    {
+      "type": "角色",
+      "name": "海绵宝宝_抬头困惑",
+      "file": "spongebob/characters/spongebob_look_up.png",
+      "description": "Q版海绵宝宝抬头困惑看上方，手账贴纸风",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/spongebob_emotions_split/r1_c1_up_alpha_clean.png"
+    },
+    {
+      "type": "角色",
+      "name": "海绵宝宝_踮脚远望",
+      "file": "spongebob/characters/spongebob_peek.png",
+      "description": "Q版海绵宝宝踮脚远望眯眼",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/spongebob_emotions_split/r1_c2_up_alpha_clean.png"
+    },
+    {
+      "type": "角色",
+      "name": "海绵宝宝_角落寻找",
+      "file": "spongebob/characters/spongebob_search.png",
+      "description": "Q版海绵宝宝蹲下在昏暗角落找东西",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/spongebob_emotions_split/r1_c3_up_alpha_clean.png"
+    },
+    {
+      "type": "角色",
+      "name": "海绵宝宝_认真听",
+      "file": "spongebob/characters/spongebob_nod.png",
+      "description": "Q版海绵宝宝认真点头听讲",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/spongebob_emotions_split/r2_c1_up_alpha_clean.png"
+    },
+    {
+      "type": "角色",
+      "name": "海绵宝宝_恍然大悟",
+      "file": "spongebob/characters/spongebob_aha.png",
+      "description": "Q版海绵宝宝恍然大悟头顶亮灯泡",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/spongebob_emotions_split/r2_c2_up_alpha_clean.png"
+    },
+    {
+      "type": "角色",
+      "name": "海绵宝宝_沙发开心",
+      "file": "spongebob/characters/spongebob_sit_happy.png",
+      "description": "Q版海绵宝宝开心坐沙发",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/spongebob_emotions_split/r2_c3_up_alpha_clean.png"
+    },
+    {
+      "type": "角色",
+      "name": "海绵宝宝_叉腰讲解",
+      "file": "spongebob/characters/spongebob_explain.png",
+      "description": "Q版海绵宝宝叉腰讲解手指前方",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/spongebob_emotions_split/r3_c1_up_alpha_clean.png"
+    },
+    {
+      "type": "角色",
+      "name": "海绵宝宝_满意叉腰",
+      "file": "spongebob/characters/spongebob_proud.png",
+      "description": "Q版海绵宝宝满意微笑双手叉腰",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/spongebob_emotions_split/r3_c2_up_alpha_clean.png"
+    },
+    {
+      "type": "角色",
+      "name": "海绵宝宝_开心跳跃",
+      "file": "spongebob/characters/spongebob_jump.png",
+      "description": "Q版海绵宝宝开心跳跃",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/spongebob_emotions_split/r3_c3_up_alpha_clean.png"
+    },
+    {
+      "type": "角色",
+      "name": "珊迪_比划讲解",
+      "file": "spongebob/characters/sandy_explain.png",
+      "description": "Q版珊迪松鼠双手比划讲解",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/sandy_split/r1_c1_up_alpha_clean.png"
+    },
+    {
+      "type": "角色",
+      "name": "珊迪_指向上方",
+      "file": "spongebob/characters/sandy_point_up.png",
+      "description": "Q版珊迪单手叉腰另一手指向上",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/sandy_split/r1_c2_up_alpha_clean.png"
+    },
+    {
+      "type": "角色",
+      "name": "珊迪_认真点头",
+      "file": "spongebob/characters/sandy_nod.png",
+      "description": "Q版珊迪认真点头",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/sandy_split/r1_c3_up_alpha_clean.png"
+    },
+    {
+      "type": "角色",
+      "name": "珊迪_惊讶",
+      "file": "spongebob/characters/sandy_surprised.png",
+      "description": "Q版珊迪惊讶捂嘴",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/sandy_split/r2_c1_up_alpha_clean.png"
+    },
+    {
+      "type": "角色",
+      "name": "珊迪_微笑招手",
+      "file": "spongebob/characters/sandy_wave.png",
+      "description": "Q版珊迪微笑招手",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/sandy_split/r2_c2_up_alpha_clean.png"
+    },
+    {
+      "type": "角色",
+      "name": "珊迪_捧灯泡",
+      "file": "spongebob/characters/sandy_lamp.png",
+      "description": "Q版珊迪双手捧小灯泡",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/sandy_split/r2_c3_up_alpha_clean.png"
+    },
+    {
+      "type": "角色",
+      "name": "珊迪_托腮思考",
+      "file": "spongebob/characters/sandy_think.png",
+      "description": "Q版珊迪托腮思考",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/sandy_split/r3_c1_up_alpha_clean.png"
+    },
+    {
+      "type": "角色",
+      "name": "珊迪_竖拇指",
+      "file": "spongebob/characters/sandy_thumbsup.png",
+      "description": "Q版珊迪竖大拇指",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/sandy_split/r3_c2_up_alpha_clean.png"
+    },
+    {
+      "type": "角色",
+      "name": "珊迪_开心挥手",
+      "file": "spongebob/characters/sandy_hi.png",
+      "description": "Q版珊迪开心挥手",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/sandy_split/r3_c3_up_alpha_clean.png"
+    },
+    {
+      "type": "道具",
+      "name": "复古大吊灯",
+      "file": "spongebob/props/chandelier.png",
+      "description": "黄铜色悬挂大吊灯（主灯象征）",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/props_split/r1_c1_up_alpha_clean.png"
+    },
+    {
+      "type": "道具",
+      "name": "迷你筒灯_AI版",
+      "file": "spongebob/props/downlight_ai.png",
+      "description": "圆形筒灯顶部发光（备用，真实版用 mini_downlight_real）",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/props_split/r1_c2_up_alpha_clean.png"
+    },
+    {
+      "type": "道具",
+      "name": "磁吸轨道灯_AI版",
+      "file": "spongebob/props/tracklight_ai.png",
+      "description": "AI画的轨道灯（备用，真实版用 track_light_real）",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/props_split/r1_c3_up_alpha_clean.png"
+    },
+    {
+      "type": "道具",
+      "name": "LED灯带",
+      "file": "spongebob/props/led_strip.png",
+      "description": "暖光LED灯带卷曲状",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/props_split/r2_c1_up_alpha_clean.png"
+    },
+    {
+      "type": "道具",
+      "name": "手绘箭头",
+      "file": "spongebob/props/arrow.png",
+      "description": "奶油黄手绘箭头",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/props_split/r2_c2_up_alpha_clean.png"
+    },
+    {
+      "type": "道具",
+      "name": "和纸胶带",
+      "file": "spongebob/props/washi_tape.png",
+      "description": "碎花和纸胶带装饰条",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/props_split/r2_c3_up_alpha_clean.png"
+    },
+    {
+      "type": "道具",
+      "name": "手绘灯泡",
+      "file": "spongebob/props/bulb_icon.png",
+      "description": "手绘小灯泡图标",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/props_split/r3_c1_up_alpha_clean.png"
+    },
+    {
+      "type": "道具",
+      "name": "手绘星星",
+      "file": "spongebob/props/star.png",
+      "description": "手绘星星点缀",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/props_split/r3_c2_up_alpha_clean.png"
+    },
+    {
+      "type": "道具",
+      "name": "沙发剪影",
+      "file": "spongebob/props/sofa_silhouette.png",
+      "description": "奶油色圆润沙发剪影",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/props_split/r3_c3_up_alpha_clean.png"
+    },
+    {
+      "type": "道具",
+      "name": "手绘黑板",
+      "file": "spongebob/props/blackboard.png",
+      "description": "片尾问答黑板（无文字，文字走字幕层）",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/elements_split/r1_c1_up_alpha_clean.png"
+    },
+    {
+      "type": "道具",
+      "name": "暖黄光斑",
+      "file": "spongebob/props/light_spot.png",
+      "description": "暖黄色圆形光斑",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/elements_split/r1_c2_up_alpha_clean.png"
+    },
+    {
+      "type": "道具",
+      "name": "柔和光晕",
+      "file": "spongebob/props/glow.png",
+      "description": "渐变色光晕",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/elements_split/r1_c3_up_alpha_clean.png"
+    },
+    {
+      "type": "道具",
+      "name": "向上光束",
+      "file": "spongebob/props/beam_up.png",
+      "description": "从底部向上发散的光束",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/elements_split/r2_c1_up_alpha_clean.png"
+    },
+    {
+      "type": "道具",
+      "name": "大问号",
+      "file": "spongebob/props/question_mark.png",
+      "description": "手绘大问号",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/elements_split/r2_c2_up_alpha_clean.png"
+    },
+    {
+      "type": "道具",
+      "name": "亮灯泡",
+      "file": "spongebob/props/bulb_light.png",
+      "description": "亮起发光的小灯泡",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/elements_split/r2_c3_up_alpha_clean.png"
+    },
+    {
+      "type": "道具",
+      "name": "星星装饰",
+      "file": "spongebob/props/star_deco.png",
+      "description": "干枯玫瑰粉手绘星星",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/elements_split/r3_c1_up_alpha_clean.png"
+    },
+    {
+      "type": "道具",
+      "name": "小云朵",
+      "file": "spongebob/props/cloud.png",
+      "description": "白色小云朵",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/elements_split/r3_c2_up_alpha_clean.png"
+    },
+    {
+      "type": "道具",
+      "name": "感叹号",
+      "file": "spongebob/props/exclamation.png",
+      "description": "手绘感叹号",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/elements_split/r3_c3_up_alpha_clean.png"
+    },
+    {
+      "type": "道具",
+      "name": "磁吸轨道灯_真实版",
+      "file": "spongebob/props/track_light_real.png",
+      "description": "垫真实产品图生成，金属轨道条+两个方形灯具向下打光",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/track_light_sticker_alpha_clean.png"
+    },
+    {
+      "type": "道具",
+      "name": "迷你筒灯_真实版",
+      "file": "spongebob/props/mini_downlight_real.png",
+      "description": "垫DELLA真实图生成，顶部发光朝上、底部封闭金属底座",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/mini_downlight_sticker_alpha_clean.png"
+    },
+    {
+      "type": "背景",
+      "name": "背景_菠萝屋客厅",
+      "file": "spongebob/backgrounds/livingroom.png",
+      "description": "手账风客厅全景含大吊灯（s01-s04）",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/bg_livingroom_2x.png"
+    },
+    {
+      "type": "背景",
+      "name": "背景_沙发区",
+      "file": "spongebob/backgrounds/sofa.png",
+      "description": "手账风沙发区含磁吸轨道（s05/s08）",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/bg_sofa_2x.png"
+    },
+    {
+      "type": "背景",
+      "name": "背景_过道",
+      "file": "spongebob/backgrounds/hallway.png",
+      "description": "手账风过道含迷你筒灯（s06）",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/bg_hallway_2x.png"
+    },
+    {
+      "type": "背景",
+      "name": "背景_洗墙",
+      "file": "spongebob/backgrounds/wallwash.png",
+      "description": "手账风墙面灯带洗墙（s07）",
+      "status": "可使用",
+      "notes": "源: 01_素材库/generated/bg_wallwash_2x.png"
+    }
+  ]
+}

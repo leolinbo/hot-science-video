@@ -1,0 +1,12 @@
+{
+  "说明": "逐场景句子表。voice-alignment.json 的 segments 顺序与此文件的全局句子顺序一一对应（TTS 输入分句顺序）。scene-config.json 的 narration_ids 引用这里的句子 id。",
+  "scenes": [
+    {
+      "scene_id": "s01",
+      "sentences": [
+        {"id": "n1", "text": "第一句口播"},
+        {"id": "n2", "text": "第二句口播"}
+      ]
+    }
+  ]
+}

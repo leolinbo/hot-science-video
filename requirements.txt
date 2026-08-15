@@ -1,0 +1,7 @@
+# hot-science-video 流水线 Python 依赖
+# 安装：uv venv .venv --python 3.12 --seed && uv pip install --python .venv/Scripts/python.exe -r requirements.txt
+faster-whisper>=1.0
+rembg>=2.0
+opencv-python>=4.9
+pillow>=10.0
+requests>=2.31

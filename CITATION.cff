@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "如果你使用了本软件，请按此格式引用。"
+title: "hot-science-video"
+abstract: "从一条推文拆解出的 13 步 AI 科普动画短视频自动化流水线：文案 → 生图 → 配音 → 对齐 → 时间轴 → 渲染 → 质检。"
+authors:
+  - given-names: hot-science-video
+    family-names: contributors
+date-released: 2026-08-15
+version: 1.0.0
+license: MIT
+keywords:
+  - ai-video
+  - remotion
+  - tts
+  - short-video
+  - pipeline

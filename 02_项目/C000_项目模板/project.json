@@ -1,0 +1,19 @@
+{
+  "project_id": "C000",
+  "title": "项目模板（复制此目录开始新视频）",
+  "question": "本条视频要回答的一个问题",
+  "reference_video": "",
+  "status": "模板",
+  "causal_chain": [
+    "因果链第 1 步（人物遇到什么）",
+    "因果链第 2 步（他做了什么）",
+    "因果链第 3 步（观众最后记住什么）"
+  ],
+  "facts_to_verify": [],
+  "outro_qa": {
+    "question": "片尾问题（概括全文）",
+    "answer": "片尾答案（少量结论）"
+  },
+  "deliverables_dir": "deliverables",
+  "created": ""
+}
